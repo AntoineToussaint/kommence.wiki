@@ -5,6 +5,9 @@ Start from the user perspective
 ## kommence init
 Create `kommence`, `kommence/exec`, `kommence/kube`, `kommence/flow` directories
 
+## kommence list
+Show all the executable, kube and flow available.
+
 ## kommence add -x
 Add an executable.
 Start a prompt.
